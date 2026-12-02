@@ -1,6 +1,6 @@
 # Example Subgraph for a simple NFT marketplace smart contract
 
-This is the partner repository for the article on how to create your own subgraph [Article]()
+This is the partner repository for the article on how to create your own subgraph [Article](https://ignaciopastorsanchez.com/blog/create-your-first-subgraph-for-your-smart-contract-with-the-graph)
 
 ## Foundry project 
 
